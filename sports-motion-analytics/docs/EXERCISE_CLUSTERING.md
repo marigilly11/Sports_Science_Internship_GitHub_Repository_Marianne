@@ -1,4 +1,4 @@
-# Earlier exercise repetition clustering (archived report only)
+# Earlier exercise repetition clustering (report only)
 
 The earlier phase used two participants performing curls, conventional push-ups,
 and jumping jacks. An exploratory segmentation found 57 repetitions. The

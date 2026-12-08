@@ -1,6 +1,6 @@
 # Sports Motion Analytics: OptiTrack and Functional Movement Screen
 
-**Sports science internship — Fall 2026**  
+**Sports science internship - Fall 2026**  
 **Status:** research project FMS / The project continues on; **not** a clinical FMS scoring application.
 
 This repository documents an exploratory motion-capture analysis conducted with

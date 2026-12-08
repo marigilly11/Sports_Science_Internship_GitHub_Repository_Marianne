@@ -1,0 +1,12 @@
+.venv/
+__pycache__/
+.pytest_cache/
+*.pyc
+outputs/
+raw_data/
+data/raw/
+*.egg-info/
+.DS_Store
+.vscode/
+# Never commit participant-level recordings or signed consent forms.
+*Professor_Scoring_Chart.jpg

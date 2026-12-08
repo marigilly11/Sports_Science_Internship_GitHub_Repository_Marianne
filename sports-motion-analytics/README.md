@@ -1,0 +1,127 @@
+# Sports Motion Analytics: OptiTrack and Functional Movement Screen
+
+**Sports science internship — Fall 2026**  
+**Status:** research prototype / teaching demonstration; **not** a clinical FMS scoring application.
+
+This repository documents an exploratory motion-capture analysis conducted with
+OptiTrack Motive CSV exports. Two subjects performed functional-movement screens
+(ASLR, overhead deep squat, and trunk stability push-up; standard/modified
+conditions where applicable). Earlier exploratory work also analyzed curls,
+push-ups, and jumping jacks using multidimensional Canonical Time Warping (CTW)
+and hybrid clustering.
+
+> **Important:** The first FMS score comparison can be replayed exactly from
+> derived, pseudonymized measurement tables. This does **not** mean the original
+> raw-data signal-processing pipeline or CTW analysis has been independently
+> reproduced. See [Reproducibility](docs/REPRODUCIBILITY.md).
+
+## Results at a glance
+
+| Assessment | Subject A — instructor / proxy | Subject B — instructor / proxy |
+|---|---|---|
+| ASLR right | 2 / 2 | 2 / 2 |
+| ASLR left | 2 / 2 | **1 / 2 (mismatch)** |
+| Modified overhead squat | 2 / 2 | 1 / 1 |
+| Modified trunk stability push-up | 1 / unscored | 1 / unscored |
+
+**Five of six scored proxy predictions agree.** Two push-up results are
+abstentions; they must not be counted as matches or errors. These figures are
+in-sample agreement on a tiny dataset, not validated accuracy estimates.
+
+The original ASLR classification used a raised-ankle projection along the
+stationary thigh, approximating the FMS landmarks, and does not fully apply
+stationary-leg neutral, knee extension, pelvic compensation or pain criteria.
+The revised bilateral analysis flagged compensation for Subject A's left-leg
+raises but did not explain Subject B's lower instructor score.
+
+![Reconstructed reference score comparison](figures/score_comparison.png)
+
+![Bilateral ASLR compensation](figures/aslr_compensation.png)
+
+## Repo contents
+
+```text
+src/sports_motion/
+  motive.py       # Parse Motive multi-row CSV header + subject-specific XYZ
+  geometry.py     # Joint-angle and smoothing helpers
+  scoring.py      # Explicit *experimental* score-proxy functions
+  report.py       # Reconstruct archived original score comparison
+  plots.py        # Rebuild archived bilateral compensation figure
+scripts/
+  inspect_motive.py # Inspect local private raw CSV metadata
+  pushup_analysis.py # Enhanced shoulder–pelvis motion diagnostics
+  inspect_raw_demo.py # Simple ASLR/squat feature inspection demo
+  optional_ctw.py   # Optional educational CCA + DTW alignment demo
+  ...
+data/reference/  # Pseudonymized archived derived features
+figures/          # Reproducible visualizations
+outputs/          # Generated locally, ignored by Git
+raw_data/         # Private raw trial files (ignored)
+docs/             # Methods, known limitations and checklist
+tests/            # Regression tests for score replay
+```
+
+## Setup (Windows / VS Code)
+
+Python 3.12–3.15 may work depending on prebuilt package availability. This
+repository uses *unpinned lower-bound dependencies* so pip can select available
+wheels. We did not validate every Python version on Windows.
+
+```powershell
+py -m venv .venv
+.\.venv\Scripts\python.exe -m pip install --upgrade pip
+.\.venv\Scripts\python.exe -m pip install --only-binary=:all: -r requirements.txt
+.\.venv\Scripts\python.exe -m pip install -e .
+.\.venv\Scripts\python.exe -m pytest -q
+```
+
+### Reproduce the archived first scoring comparison
+
+```powershell
+.\.venv\Scripts\python.exe -m sports_motion.report
+.\.venv\Scripts\python.exe -m sports_motion.plots
+```
+
+The `outputs/replayed/` folder will contain:
+`score_comparison.csv`, `score_comparison.png`, `summary.txt` and
+`aslr_compensation.png`. Input is **derived measurements**, not the raw trials.
+
+### Inspect your own Motive CSV
+
+Place consented CSV files in a private `data/raw/` folder, then run:
+
+```powershell
+.\.venv\Scripts\python.exe scripts/inspect_motive.py data/raw/your-trial.csv Marianne
+```
+
+Do **not** expect the above inspection utility to reconstruct the archived
+feature table. That original signal extraction is not available here.
+
+## Methodological and privacy notes
+
+- Scores of 0 for pain/clearing cannot be inferred from XYZ marker positions.
+- The FMS guide provides descriptive grading criteria, not the 90-degree squat
+  or 5-degree compensation thresholds used in the prototype.
+- A high shoulder–pelvis motion correlation does not prove an acceptable push-up.
+- CTW measures pattern similarity, not correct technique or FMS grade.
+- Public repository should **not** contain raw OptiTrack recordings,
+  classroom grading photographs, participants' identity mapping, or the scanned
+  copyrighted FMS instruction sheet without authorization.
+
+More details: [Exercise clustering](docs/EXERCISE_CLUSTERING.md) ·
+[Methodology](docs/METHODOLOGY.md) ·
+[Reproducibility](docs/REPRODUCIBILITY.md) ·
+[Raw data guidance](data/raw_README.md).
+
+## Attributions
+
+OptiTrack Motive exports: [official CSV documentation](https://docs.optitrack.com/motive/data-export/data-export-csv).
+FMS scoring reference: instructional handout supplied during the internship;
+no scanned copy distributed in this repository. Refer to the authorized FMS
+materials for complete scoring instructions.
+
+## License
+
+Code: [MIT License](LICENSE). Derived data are teaching examples; no claim is
+made that a code license grants permission to reidentify participants or
+redistribute original study recordings or assessment materials.

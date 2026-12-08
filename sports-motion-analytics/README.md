@@ -122,6 +122,4 @@ materials for complete scoring instructions.
 
 ## License
 
-Code: [MIT License](LICENSE). Derived data are teaching examples; no claim is
-made that a code license grants permission to reidentify participants or
-redistribute original study recordings or assessment materials.
+Code: Derived data are teaching examples.

@@ -8,7 +8,7 @@ This repository documents the practical work completed during the Fall 2026 Spor
 For the first analyzed movement recordings at the lab, we practiced being the subjects by doing different sports movements. My colleague did a golf movement, and I did the left-hand tennis technique. Each one of us did three repetitions of each movement and it lasted each for 15 seconds.
 
 #reducing size of the image
-<img src="figures/Image_left_tennis_movement.png" width="50%" alt="Description">
+<img src="figures/Image_left_tennis_movement.png" width="30%" alt="Description">
 
 This repository documents an exploratory motion-capture analysis conducted with 
 OptiTrack Motive CSV exports. Two subjects performed functional-movement screens

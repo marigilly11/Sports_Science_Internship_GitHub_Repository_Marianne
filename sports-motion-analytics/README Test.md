@@ -9,7 +9,7 @@ For the first analyzed movement recordings at the lab, we practiced being the su
 
 ![](figures/Image_left_tennis_movement.png)
 
-This repository documents an exploratory motion-capture analysis conducted with
+This repository documents an exploratory motion-capture analysis conducted with 
 OptiTrack Motive CSV exports. Two subjects performed functional-movement screens
 (ASLR, overhead deep squat, and trunk stability push-up; standard/modified
 conditions where applicable). Earlier exploratory work also analyzed curls,

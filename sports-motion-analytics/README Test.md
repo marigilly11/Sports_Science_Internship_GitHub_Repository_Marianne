@@ -5,6 +5,8 @@
 
 This repository documents the practical work completed during the Fall 2026 Sports Science Internship in the motion capture laboratory, including hands-on activities and research projects related to sports analytics.
 
+
+
 For the first analyzed movement recordings at the lab, we practiced being the subjects by doing different sports movements. My colleague did a golf movement, and I did the left-hand tennis technique. Each one of us did three repetitions of each movement and it lasted each for 15 seconds.
 
 <img src="figures/Image_left_tennis_movement.png" width="30%" alt="Description">
@@ -29,6 +31,8 @@ The second point to focus on in this activity was to isolate 1-2 angles or posit
 <img src="figures/Elbow FlexionExtension Kinematics - Trial 3.png" width="50%" alt="Description">
 
 Now, comparing the motion curves from the machine to the videos we recorded at the lab doing the activities, it can be observed that in trials 2 and 3 the flexion-extension patterns between the right and left elbows were similar, mostly during the main phase of the movement. Trial 1 shows slightly greater elbow flexion in the left elbow than in the right during the preparation and midpoint phases of the movement. This difference is likely because it was the first trial of the procedure, and the subject needed time to adjust to the movement and become comfortable performing it. Overall, the movement patterns were consistent between both elbows across all trials, although small differences in joint angles and timing were observed during the preparation and baseline positions.
+
+
 
 This repository documents an exploratory motion-capture analysis conducted with 
 OptiTrack Motive CSV exports. Two subjects performed functional-movement screens

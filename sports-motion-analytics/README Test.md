@@ -11,7 +11,7 @@ For the first analyzed movement recordings at the lab, we practiced being the su
 
 For the analysis of this activity, we were able to segment out the different trials/repetitions for each activity. In my case, I reviewed the frame ranges for each peak and analyzed the movement patterns of the left and right arms during the two-handed backhand, using the data I collected alongside the video footage. I also plan to calculate the right hand's velocity along the x, y, and z axes (in units per second) for each frame and generate a graph with the help of Excel.
 
-<img src="figures/Picture1_Right_hand_Graph.png" width="30%" alt="Description">
+<img src="figures/Picture1_Right_hand_Graph.png" width="50%" alt="Description">
 
 This repository documents an exploratory motion-capture analysis conducted with 
 OptiTrack Motive CSV exports. Two subjects performed functional-movement screens

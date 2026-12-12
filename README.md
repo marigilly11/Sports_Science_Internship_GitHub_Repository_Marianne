@@ -1,4 +1,4 @@
-# FMS scoring project: professor comparison (NO CTW)
+# FMS scoring project: professor comparison
 
 This edition keeps the **first** published score comparison rather than the later revised raw ASLR method.
 

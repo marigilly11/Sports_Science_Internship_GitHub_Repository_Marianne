@@ -46,10 +46,9 @@ Steps explanation:
 •	I didn't know how to say if the second time was incorrect compared to the first jumping jacks, but I was thinking of using the velocity to show how closely the movements the second time resemble the first jumping jack “correct” movements.
 •	I used the columns of Time and positions X, Y and Z for the Right hand (Rhand skeletal segment) and left hand (LHand skeletal segment) from the CSV file. 
 •	Can be organized as Time, Rhand Position x, Lhand Position x, Rhand Position y, Lhand Position y, Rhand Position z, Lhand Position z. 
-•	And each velocity component is obtained by subtracting, for each frame, the positions immediately before and after the frame being analyzed.
+•	And each velocity component (vx,vy,vz) is obtained by subtracting, for each frame, the positions immediately before and after the frame being analyzed. The velocity was then calculated for the right hand with the square root of the sum of all velocity components.
 
-<img src="figures/image.png" width="20%" alt="Description">
-
+** This is the magnitude of the three-dimensional velocity vector, technically called resultant speed or resultant velocity. It provides one scalar measurement for each frame and is therefore suitable for one-dimensional Dynamic Time Warping (DTW). **
 
 This repository documents an exploratory motion-capture analysis conducted with 
 OptiTrack Motive CSV exports. Two subjects performed functional-movement screens

@@ -48,7 +48,7 @@ Steps explanation:
 •	Can be organized as Time, Rhand Position x, Lhand Position x, Rhand Position y, Lhand Position y, Rhand Position z, Lhand Position z. 
 •	And each velocity component is obtained by subtracting, for each frame, the positions immediately before and after the frame being analyzed.
 
-
+<img src="figures/image.png" width="20%" alt="Description">
 
 
 This repository documents an exploratory motion-capture analysis conducted with 

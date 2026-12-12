@@ -1,4 +1,4 @@
-# Sports Science Internship - Sports Analytics - OptiTrack and Functional Movement Screen (FMS)
+# Sports Science Internship - Sports Analytics - OptiTrack First Analysis
 
 **Sports science internship - Fall 2026**  
 **Status:** research project FMS / The project continues on; **not** a clinical FMS scoring application.
@@ -12,6 +12,14 @@ For the first analyzed movement recordings at the lab, we practiced being the su
 For the analysis of this activity, we were able to segment out the different trials/repetitions for each activity. In my case, I reviewed the frame ranges for each peak and analyzed the movement patterns of the left and right arms during the two-handed backhand, using the data I collected alongside the video footage. I also plan to calculate the right hand's velocity along the x, y, and z axes (in units per second) for each frame and generate a graph with the help of Excel.
 
 <img src="figures/Picture1_Right_hand_Graph.png" width="50%" alt="Description">
+
+The previous graph shows a pattern of low speed, followed by a peak, another period of low speed, a second peak, and then a return to low speed. The analysis was based on the assumption that each peak represents the point of maximum velocity reached while raising the elbow to head height, which corresponds to the final phase of the left-hand movement during a two-handed tennis stroke.
+
+The first trial started around frame 1045 and reached a peak at frame 1284. The second trial started around frame 1486 and peaked at frame 1593, while the third trial starting at frame 1780 and peaked at frame 1884.
+
+Comparison graph obtained with the help of Chatgpt:
+
+
 
 This repository documents an exploratory motion-capture analysis conducted with 
 OptiTrack Motive CSV exports. Two subjects performed functional-movement screens

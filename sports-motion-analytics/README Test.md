@@ -32,7 +32,21 @@ The second point to focus on in this activity was to isolate 1-2 angles or posit
 Now, comparing the motion curves from the machine to the videos we recorded at the lab doing the activities, it can be observed that in trials 2 and 3 the flexion-extension patterns between the right and left elbows were similar, mostly during the main phase of the movement. Trial 1 shows slightly greater elbow flexion in the left elbow than in the right during the preparation and midpoint phases of the movement. This difference is likely because it was the first trial of the procedure, and the subject needed time to adjust to the movement and become comfortable performing it. Overall, the movement patterns were consistent between both elbows across all trials, although small differences in joint angles and timing were observed during the preparation and baseline positions.
 
 **September 29**
-1. Considering data from the right forearm Tennis - Marianne:
+1. Considering data from the right forearm Tennis - Marianne, I obtained the following graph:
+<img src="figures/tennis_velocity_Marianne.png" width="50%" alt="Description">
+
+Steps explanation:
+•	Using the right forehand data (RF arm in the positions x, y and z), the velocity was calculated for each position component to obtain one velocity in total.
+•	My right-hand velocity signal shows six prominent movement peaks, rather than three. They occur at approximately 4.49, 7.63, 10.83, 14.11, 17.26, and 20.36 seconds.
+•	I think that this time I did more movements than the three trials for the right-hand forehand movement.
+
+2. Activity: Jumping Jacks 5 good, 5 bad – Velocity curve using the Right Hand data (Rhand):
+
+•	First, we did the “good” movement of the jumping jacks and then the “incorrect” movements of the jumping jacks.
+•	I didn't know how to say if the second time was incorrect compared to the first jumping jacks, but I was thinking of using the velocity to show how closely the movements the second time resemble the first jumping jack “correct” movements.
+•	I used the columns of Time and positions X, Y and Z for the Right hand (Rhand skeletal segment) and left hand (LHand skeletal segment) from the CSV file. 
+•	Can be organized as Time, Rhand Position x, Lhand Position x, Rhand Position y, Lhand Position y, Rhand Position z, Lhand Position z. 
+•	And each velocity component is obtained by subtracting, for each frame, the positions immediately before and after the frame being analyzed.
 
 
 

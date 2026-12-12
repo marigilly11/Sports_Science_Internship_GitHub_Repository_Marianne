@@ -50,6 +50,7 @@ Steps explanation:
 
 ** This is the magnitude of the three-dimensional velocity vector, technically called resultant speed or resultant velocity. It provides one scalar measurement for each frame and is therefore suitable for one-dimensional Dynamic Time Warping (DTW). **
 
+
 This repository documents an exploratory motion-capture analysis conducted with 
 OptiTrack Motive CSV exports. Two subjects performed functional-movement screens
 (ASLR, overhead deep squat, and trunk stability push-up; standard/modified

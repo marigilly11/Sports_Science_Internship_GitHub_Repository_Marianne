@@ -31,7 +31,7 @@ The second point to focus on in this activity was to isolate 1-2 angles or posit
 
 Now, comparing the motion curves from the machine to the videos we recorded at the lab doing the activities, it can be observed that in trials 2 and 3 the flexion-extension patterns between the right and left elbows were similar, mostly during the main phase of the movement. Trial 1 shows slightly greater elbow flexion in the left elbow than in the right during the preparation and midpoint phases of the movement. This difference is likely because it was the first trial of the procedure, and the subject needed time to adjust to the movement and become comfortable performing it. Overall, the movement patterns were consistent between both elbows across all trials, although small differences in joint angles and timing were observed during the preparation and baseline positions.
 
-**September 24**
+**September 29**
 1. Considering data from the right forearm Tennis - Marianne:
 
 

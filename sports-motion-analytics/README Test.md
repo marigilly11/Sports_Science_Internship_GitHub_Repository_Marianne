@@ -19,7 +19,7 @@ The first trial started around frame 1045 and reached a peak at frame 1284. The 
 
 Comparison graph obtained with the help of Chatgpt:
 
-
+<img src="figures/Rhand_graph_AI_to_compare.png" width="50%" alt="Description">
 
 This repository documents an exploratory motion-capture analysis conducted with 
 OptiTrack Motive CSV exports. Two subjects performed functional-movement screens

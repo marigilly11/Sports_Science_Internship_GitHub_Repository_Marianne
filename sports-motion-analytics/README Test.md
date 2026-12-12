@@ -21,6 +21,8 @@ Comparison graph obtained with the help of Chatgpt:
 
 <img src="figures/Rhand_graph_AI_to_compare.png" width="50%" alt="Description">
 
+The second point to focus on in this activity was to isolate 1-2 angles or positions from the raw data that are important to our activity. In this case, right and left elbow flexion angles were selected for each trial. To calculate these angles, data from the right upper arm, right forearm, and right hand were used to determine the elbow angle frame by frame.
+
 This repository documents an exploratory motion-capture analysis conducted with 
 OptiTrack Motive CSV exports. Two subjects performed functional-movement screens
 (ASLR, overhead deep squat, and trunk stability push-up; standard/modified

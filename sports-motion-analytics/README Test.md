@@ -27,6 +27,7 @@ The second point to focus on in this activity was to isolate 1-2 angles or posit
 
 
 
+
 This repository documents an exploratory motion-capture analysis conducted with 
 OptiTrack Motive CSV exports. Two subjects performed functional-movement screens
 (ASLR, overhead deep squat, and trunk stability push-up; standard/modified

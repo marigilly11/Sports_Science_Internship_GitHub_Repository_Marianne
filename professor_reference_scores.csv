@@ -1,0 +1,11 @@
+subject,assessment,side,condition,professor_score,source,algorithm_score,status
+Elizabeth,Active straight-leg raise,Right,standard,2,Professor_Scoring_Chart.jpg,,Not independently validated
+Elizabeth,Active straight-leg raise,Left,standard,2,Professor_Scoring_Chart.jpg,,Not independently validated
+Elizabeth,Active straight-leg raise,Final,bilateral minimum,2,Professor_Scoring_Chart.jpg,,Not independently validated
+Marianne,Active straight-leg raise,Right,standard,2,Professor_Scoring_Chart.jpg,,Not independently validated
+Marianne,Active straight-leg raise,Left,standard,1,Professor_Scoring_Chart.jpg,,Not independently validated
+Marianne,Active straight-leg raise,Final,bilateral minimum,1,Professor_Scoring_Chart.jpg,,Not independently validated
+Elizabeth,Deep squat,Final,modified,2,Professor_Scoring_Chart.jpg,,Not independently validated
+Marianne,Deep squat,Final,modified,1,Professor_Scoring_Chart.jpg,,Not independently validated
+Elizabeth,Trunk stability push-up,Final,modified,1,Professor_Scoring_Chart.jpg,,Not independently validated
+Marianne,Trunk stability push-up,Final,modified,1,Professor_Scoring_Chart.jpg,,Not independently validated

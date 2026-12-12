@@ -1,0 +1,13 @@
+subject,activity,condition,side,repetitions_detected,rises_detected,kinematic_proxy_score,professor_score,assessment_proxy_score,agreement,status
+Elizabeth,ASLR,standard,Left,2,,2.0,2.0,,MATCH,KINEMATIC PROXY ONLY; stationary-leg neutrality unverified; pain unassessed
+Elizabeth,ASLR,standard,Right,2,,2.0,2.0,,MATCH,KINEMATIC PROXY ONLY; stationary-leg neutrality unverified; pain unassessed
+Elizabeth,Deep squat,modified,bilateral,1,,2.0,2.0,,MATCH,"KINEMATIC PROXY, NOT OFFICIAL FMS SCORE"
+Elizabeth,Deep squat,standard,bilateral,1,,,,,UNSCORED,UNSCORED
+Elizabeth,Trunk stability push-up,modified,bilateral,0,1.0,1.0,1.0,1.0,MATCH,"KINEMATIC PROXY, NOT OFFICIAL FMS SCORE"
+Elizabeth,Trunk stability push-up,standard,bilateral,0,1.0,1.0,,1.0,UNSCORED,"KINEMATIC PROXY, NOT OFFICIAL FMS SCORE"
+Marianne,ASLR,standard,Left,2,,1.0,1.0,,MATCH,KINEMATIC PROXY ONLY; stationary leg manually verified non-neutral; proxy capped at 1; pain unassessed
+Marianne,ASLR,standard,Right,2,,3.0,2.0,,MISMATCH,KINEMATIC PROXY ONLY; stationary-leg neutrality unverified; pain unassessed
+Marianne,Deep squat,modified,bilateral,1,,1.0,1.0,,MATCH,"KINEMATIC PROXY, NOT OFFICIAL FMS SCORE"
+Marianne,Deep squat,standard,bilateral,1,,,,,UNSCORED,UNSCORED
+Marianne,Trunk stability push-up,modified,bilateral,0,2.0,1.0,1.0,1.0,MATCH,"KINEMATIC PROXY, NOT OFFICIAL FMS SCORE"
+Marianne,Trunk stability push-up,standard,bilateral,0,1.0,1.0,,1.0,UNSCORED,"KINEMATIC PROXY, NOT OFFICIAL FMS SCORE"

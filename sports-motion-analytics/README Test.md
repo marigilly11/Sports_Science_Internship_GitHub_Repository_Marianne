@@ -1,4 +1,4 @@
-# Sports Science Internship - Sports Analytics - OptiTrack First Analysis
+# Sports Science Internship - Sports Analytics - OptiTrack Analysis
 
 **Sports science internship - Fall 2026**  
 **Status:** research project FMS / The project continues on; **not** a clinical FMS scoring application.
